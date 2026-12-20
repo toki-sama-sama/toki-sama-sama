@@ -1,5 +1,5 @@
 ## Hi there 👋
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,blender,bootstrap,cs,dotnet,java,idea,jquery,kotlin,mysql,nodejs,php,py,react,robloxstudio,unity,vscode,windows)](https://skillicons.dev)
 <!--
 **toki-sama-sama/toki-sama-sama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
